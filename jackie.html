@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cat Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    <nav>
+        <h1>My Cat Hub</h1>
+        <img id="open-menu" src="images/Menu_icon.svg" alt="open-menu" width="40">
+        <img id="close-menu" src="images/Close_menu.png" alt="close-menu" width="40"
+         style="display: none;">
+        <ul id="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Adoption</a></li>
+
+        </ul>
+    </nav>
+    <div class="intro">
+        <h2>Welcome to My Cat Hub</h2>
+        <p>
+            Your one-stop hub for everything about cats. Discover what makes cats meow, purr,
+            play and feel at home.
+        </p>
+    </div>
+    <main>
+        <div class="photo">
+        <h3><a href="#">Click to view more Cat photos</a></h3>
+        <div class="photo-row">
+        <img src="images\cats.jpg" alt="cats-relaxing" width="200">
+        <img src="images\cat.jpg" alt="Cat-watching" width="200">
+        </div>
+        </div>
+
+        
+        <h2 class="list">Cat List</h2>
+        <div class="love">
+            <p id="paragraph"><strong>Things Cats love:</strong></p>
+            <ol>
+                <li>
+                    Taking a nap <br>
+                    <img src="images\cat_nap1.jpg" alt="cat_nap1" width="200">
+                </li>
+                <br><br>
+                <li>
+                    Getting cuddles and chin rub <br>
+                    <img src="images\cat-cuddle.jpg" alt="cat-cuddles" width="200">
+                </li>
+                <br><br>
+                <li>
+                    Cat nip <br>
+                    <img src="images\cat-nip.jpg" alt="cat-nip" width="200">
+                </li>
+                <br><br>
+            </ol>
+            <br><br>
+            <p id="paragraph"><strong>Things Cats Hate:</strong></p>
+            <ol>
+                <li>
+                    Getting wet<br>
+                    <img src="images\cat-getting wet.jpg" alt="Wet_cat" width="200px">
+                </li>
+                <br><br>
+                <li>
+                    Loud noise<br>
+                    <img src="images\loud-noise.jpg" alt="loud_noise" width="200px">
+                </li>
+                <br><br>
+                <li>
+                    Thunder <br>
+                    <img src="images\cat-hiding from thunder.jpg" alt="hiding_cat" width="200px">
+                </li>
+                <br><br>
+            </ol>
+        </div>
+
+        <form action="Submit_cat_type" method="post">
+        <h2>What's Your Cat name?</h2>
+        <label for="Cat_Name" Cat_Name:></label>
+        <input type="text" name="Cat_Name" required><br>
+       
+
+        <h2 id="gender">Cat's Gender</h2>
+        <input id="Male" type="radio" name="gender" value="Male">
+        <label for="Male"> Male:</label>
+        
+        <input id="Female" type="radio" name="gender" value="Female">
+        <label for="Female"></label>Female:</label><br>
+      
+       
+        <h2>How Old is Your Cat</h2>
+        <select name="age">
+            <option>under 1 year</option>
+            <option>1-3 years</option>
+            <option>4-6 years</option>
+            <option>above 7 years</option>
+        </select><br>
+         
+      
+        
+        <h3>Is your cat an oudoor or indoor cat?</h3>
+        <label for="Indoor"> <input id="Indoor" type="radio" name="cat_type" value="Indoor">
+            Indoor:</label><br>
+        <label for="Outdoor"><input id="Outdoor"type="radio" name="cat_type" value="Outdoor">
+             Outdoor</label><br><br>
+
+        <h3>What's Your Cat Personality?</h3>
+        <p class="select">Select all that describes your cat</p>
+        <input id="Playful" type="checkbox" name="personality" value="Playful">
+        <label for="Playful">Playful:</label><br>
+        <input id="Loving" type="checkbox" name="personality" value="Loving">
+        <label for="Loving">Loving:</label><br>
+        <input id="Curious" type="checkbox" name="personality" value="Curious">
+        <label for="Curious">Curious:</label><br>
+        <input id="Clingy" type="checkbox" name="personality" value="Clingy">
+        <label for="Clingy">Clingy:</label><br>
+        <input id="Mischevous" type="checkbox" name="personality" value="Mischevous">
+        <label for="Mischevous">Mischevous:</label><br>
+
+        <h3>Upload a Photo of Your Cat</h3>
+        <input class="upload" type="file" name="cat_photo" accept="image/*"><br>
+        
+
+        <h3>Fun fact About Your Cat</h3>
+        <p id="share">Share something interesting , funny or cool that makes you think your 
+            cat is unique.
+        </p>
+        <label for="Fun-fact">Fun-fact</label>
+        <input class="Fun-fact" type="text" name="Fun-fact" required><br><br>
+     
+        <input id="submit" type="submit" value="submit all">
+
+    </form>
+    </main>
+    <footer>
+        <p>Thanks for visiting My Cat Hub.<br>Follow us:</p>
+        <ul>
+            <li>Instagram: <a href="#">My cathub.ig</a></li>
+            <li>Tiktok: <a href="#">Cats Homehub</a></li>
+            
+        </ul>
+        <br><br>
+         <p>No copyright - <a href="#">@My CatHub.com</a></p>
+    </footer>
+
+
+    <script>
+  const openMenu = document.getElementById('open-menu');
+  const closeMenu = document.getElementById('close-menu');
+  const navLinks = document.getElementById('nav-links');
+
+  openMenu.addEventListener('click', () => {
+    navLinks.classList.add('show');
+    openMenu.style.display = 'none';
+    closeMenu.style.display = 'block';
+  });
+
+  closeMenu.addEventListener('click', () => {
+    navLinks.classList.remove('show');
+    closeMenu.style.display = 'none';
+    openMenu.style.display = 'block';
+  });
+</script>
+
+
+</body>
+</html>

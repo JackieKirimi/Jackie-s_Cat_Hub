@@ -1,0 +1,285 @@
+:root{
+    --primary-color:var(#ffcc00);
+    --secondary-color:var(antiquewhite);
+    --auxilary-color:var(skyblue);
+    --padding-horizontal:var(100px);
+    --font-family: "Poppins", sans-serif;
+    
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: var(--font-family);
+    background-color:#d96e2c;
+
+}
+#nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+#open-menu,
+#close-menu {
+  display: none;
+  cursor: pointer;
+}
+
+/* Responsive styles for small screens */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #open-menu,
+  #close-menu {
+    display: block;
+    margin-left: auto;
+    margin-bottom: 10px;
+  }
+#nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  #nav-links.show {
+    display: flex;
+  }
+
+  nav ul li a {
+    padding: 10px 0;
+    display: block;
+  }
+}
+
+nav{
+    background-color: #fff5e6;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px var(--padding-horizontal);
+}
+nav >ul{
+    list-style-type: none;
+    display: flex;
+    margin-top: auto;
+    margin-bottom: auto;
+
+}
+nav>ul>li>a{
+    text-decoration: none;
+    color: black;
+    padding: 8px;
+}
+h1{
+    font-family: var(--font-family);
+    font-size: 38px;
+    font-weight: 0;
+    margin-top: auto;
+    margin-bottom: auto;
+    color: black;
+    margin: 10px;
+}
+.intro{
+    background: color black; ;
+    padding: 20px var(--padding-horizontal);
+    text-align: center;
+    margin: 20px auto;
+   
+}
+.intro h2{
+    font-size: 2.2rem;
+    color: black; ;
+    padding: 20px;
+}
+.intro p{
+    font-size: 1.2rem;
+    color: rgb(122, 0, 0);
+    line-height: 1.8;
+}
+
+.photo h3{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.photo h3 a{
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;  
+}
+.photo h3 a:hover{
+    color: #ffcc00;
+}
+.photo-row{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.photo-row img{
+    width: 45%;
+    height: 600px;
+    transition:transform 0.5s ease;
+}
+.list{
+    font-size: 2rem;
+    color: bisque;
+    text-align: center;
+    margin: 40px 0 20px 0;
+    font-family: var(--font-family);
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 3px ;
+}
+#paragraph{
+    font-size: 24px;
+    font-family: var(--font-family);
+}
+.love ol{
+    list-style: none;
+    color: antiquewhite;
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    margin: 0 auto 40px auto;
+    gap: 10px;
+    justify-content: space-between;
+    padding: 0;
+
+}
+.love>ol>li{
+    padding: 15px;
+    text-align: center;
+    width: 250px;
+}
+.love ol li img{
+    width: 100%;
+    height: auto;
+}
+form h2,
+form h3 {
+    font-size: 1.8rem;
+    color: #500;
+    margin: 30px 20px 5px 20px; /* reduced bottom margin */
+    font-family: var(--font-family);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+form p.select,
+form p#share {
+    margin: 0 20px 10px 20px; /* no top margin, small bottom gap */
+    font-size: 1rem;
+    color: black; /* soft beige for readability */
+    font-family: var(--font-family);
+}
+
+/* Text input */
+form input[type="text"],
+form .Fun-fact {
+    width: 60%;
+    display: block;
+    padding: 10px 15px;
+    margin: 0 20px 20px 20px;
+    font-size: 1rem;
+    background-color: #fff5e6;
+    color: #500;
+    border: none;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    }
+/* Radio buttons and checkboxes */
+form input[type="radio"],
+form input[type="checkbox"] {
+    margin: 0 10px 5px 20px; /* tight spacing */
+    accent-color: #500;
+}
+
+form label {
+    font-size: 1rem;
+    color: black;
+    font-family: var(--font-family);
+}
+form label[for="Fun-fact"] {
+    display: block;
+    margin: 0 20px 5px 20px; /* aligns with the heading */
+    font-size: 1rem;
+    color: black;
+    font-family: var(--font-family);
+}
+
+
+/* Select dropdown */
+form select {
+    margin: 0 20px 20px 20px;
+    padding: 10px;
+    font-size: 1rem;
+    background-color: #fff5e6;
+    border: none;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* File upload */
+.upload {
+    margin: 0 20px 20px 20px;
+    padding: 10px;
+    background-color: #fff5e6;
+    border: none;
+    font-size: 1rem;
+}
+/* Submit button */
+#submit {
+    margin: 30px 20px;
+    padding: 12px 25px;
+    background-color: #500;
+    color: bisque;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#submit:hover {
+    background-color: #ffcc00;
+    color: black;
+}
+
+footer {
+    background-color: #fff5e6; 
+    padding: 40px var(--padding-horizontal);
+    text-align: center;
+    font-family: var(--font-family);
+    color: #500;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+footer p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+footer ul li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+footer a {
+    text-decoration: none;
+    color: #d96e2c; /* warm orange for links */
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffcc00; /* golden yellow on hover */
+}
